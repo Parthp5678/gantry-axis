@@ -4,7 +4,7 @@ Arduino code that drives one axis of a machine with a stepper motor and a lead s
 
 **Try it in your browser:** https://wokwi.com/projects/484215002576077825
 
-![Simulator](simulator.png)
+![Simulator](simulation.png)
 
 ## What it does
 
